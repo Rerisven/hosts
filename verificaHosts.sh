@@ -24,3 +24,5 @@ cat /etc/hosts | grep '^[0-9]' | while read ipGasit nume
 do
   verificaHosts "$ipGasit" "$nume" "$dnsServer"
 done
+
+echo "Modificat de Studentul A"
